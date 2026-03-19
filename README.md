@@ -20,6 +20,8 @@ Ajudar usuários a entender quanto seus aparelhos consomem de energia e o custo 
 
 ## 🧮 Fórmula utilizada
 
+Consumo mensal (kWh) = (Potência × Horas por dia × 30) / 1000
+
 ---
 
 ## 💡 Exemplo
